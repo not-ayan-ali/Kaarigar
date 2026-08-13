@@ -1,0 +1,256 @@
+{
+    "@@locale": "en",
+    "home": "Home",
+    "appTitle": "Kaarigar",
+    "locationRequiredError": "Location is required. Please enable GPS.",
+    "invalidPriceError": "Please enter valid numbers for price.",
+    "profileCreated": "Profile Created",
+    "goToHome": "Go to Home",
+    "failedToSaveProfile": "Failed to save profile: {error}",
+    "@failedToSaveProfile": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "createWorkerProfile": "Create Worker Profile",
+    "saveProfile": "Save Profile",
+    "failedToLoadProfile": "Failed to load profile: {error}",
+    "@failedToLoadProfile": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "jobAccepted": "Job accepted!",
+    "failedToAcceptJob": "Failed to accept job: {error}",
+    "@failedToAcceptJob": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "findingWorkersNearYou": "Finding workers near you...",
+    "workerProfileNotFound": "Worker profile not found",
+    "errorText": "Error: {error}",
+    "@errorText": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "accept": "Accept",
+    "noOpenJobsRightNow": "No open jobs right now",
+    "couldNotLoadRatings": "Could not load ratings",
+    "noJobsAcceptedYet": "No jobs accepted yet",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "rated": "Rated",
+    "rate": "Rate",
+    "chat": "Chat",
+    "ratingSubmitted": "Rating submitted!",
+    "failedToSubmitRating": "Failed to submit rating: {error}",
+    "@failedToSubmitRating": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "submitRating": "Submit Rating",
+    "settings": "Settings",
+    "appTheme": "App Theme",
+    "systemDefault": "System Default",
+    "followDeviceTheme": "Follow your device theme",
+    "light": "Light",
+    "alwaysUseLightMode": "Always use light mode",
+    "dark": "Dark",
+    "alwaysUseDarkMode": "Always use dark mode",
+    "failedToCompleteJob": "Failed to complete job. Please try again.",
+    "jobPosted": "Job Posted",
+    "loadingJobDetails": "Loading job details...",
+    "somethingWentWrong": "Something went wrong:\n{error}",
+    "@somethingWentWrong": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "jobInProgress": "Job In Progress",
+    "chatWithWorker": "Chat with Worker",
+    "markComplete": "Mark Complete",
+    "backToHome": "Back to Home",
+    "jobCompleted": "Job Completed",
+    "notifyingNearbyWorkers": "Notifying Nearby Workers",
+    "loadingWorkerDetails": "Loading worker details...",
+    "couldNotLoadWorkerDetails": "Could not load worker details.",
+    "noWorkerDetailsFound": "No worker details found.",
+    "findingNearbyWorkers": "Finding nearby workers...",
+    "seedDemoData": "Seed Demo Data",
+    "back": "Back",
+    "postAJob": "Post a Job",
+    "urgency": "Urgency",
+    "now": "Now",
+    "scheduled": "Scheduled",
+    "postJob": "Post Job",
+    "errorLoadingJobs": "Error loading jobs:\n{error}",
+    "@errorLoadingJobs": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "viewDetails": "View Details",
+    "postANewJob": "Post a New Job",
+    "noActiveJobs": "No active jobs",
+    "failedToSendMessages": "Failed to send message. Check your connection.",
+    "loadingMessages": "Loading messages...",
+    "errorLoadingMessages": "Error loading messages:\n{error}",
+    "@errorLoadingMessages": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "noMessagesYet": "No messages yet",
+    "iNeedAWorker": "I need a worker",
+    "iAmAWorker": "I am a worker",
+    "signInFailed": "Sign in failed. Please try again.",
+    "noRoleFound": "No role found. Please sign up.",
+    "signUpFailed": "Sign up failed. Please try again.",
+    "somethingWentWrongGeneric": "Something went wrong: {error}",
+    "@somethingWentWrongGeneric": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "loading": "Loading...",
+    "loadingYourProfile": "Loading your profile...",
+    "couldNotLoadYourProfile": "Could not load your profile. Check your connection.",
+    "checkingProfile": "Checking profile...",
+    "noRoleAssigned": "Your account has no role assigned. Please sign up again.",
+    "retry": "Retry",
+    "language": "Language",
+    "english": "English",
+    "urdu": "Urdu",
+    "findTrustedWorkersNearYou": "Find trusted workers near you",
+    "onboardingSkip": "Skip",
+    "onboardingNext": "Next",
+    "onboardingGetStarted": "Get Started",
+    "onboardingTitle1": "Welcome to Kaarigar",
+    "onboardingDesc1": "Kaarigar connects you with nearby verified workers — electricians, plumbers, tailors, AC technicians, and carpenters.",
+    "onboardingTitle2": "Post a Job",
+    "onboardingDesc2": "Describe your task, pick your budget and urgency, and we'll match you with the best workers in your area.",
+    "onboardingTitle3": "Get Matched to Jobs",
+    "onboardingDesc3": "Workers receive job alerts that match their trade and location. Browse, pick, and accept jobs that fit your schedule.",
+    "onboardingTitle4": "Ratings & Trust",
+    "onboardingDesc4": "After every job, both sides rate each other. High ratings build trust and lead to better matches for everyone.",
+    "howItWorks": "How it works",
+    "email": "Email",
+    "password": "Password",
+    "passwordMinLength": "Password must be at least 6 characters",
+    "enterEmail": "Enter your email",
+    "login": "Login",
+    "signUp": "Sign Up",
+    "dontHaveAccount": "Don't have an account? Sign Up",
+    "alreadyHaveAccount": "Already have an account? Login",
+    "joiningAs": "Joining as {role}",
+    "@joiningAs": {
+        "placeholders": {
+            "role": {}
+        }
+    },
+    "customerRole": "a Customer",
+    "workerRole": "a Worker",
+    "open": "Open",
+    "tapToPostJob": "Tap the button below to post a new job.",
+    "selectTrade": "Select Trade",
+    "whatWorkerNeeded": "What kind of worker do you need?",
+    "shortDescription": "Short Description",
+    "describeWorkNeeded": "Briefly describe the work needed",
+    "enterDescription": "Enter a description",
+    "fetchingLocation": "Fetching location...",
+    "locationAcquired": "Location acquired",
+    "locationUnavailable": "Location unavailable - enable GPS",
+    "workerAcceptedJob": "A worker has accepted your job and is on the way!",
+    "jobMarkedComplete": "This job has been marked as complete.",
+    "searchingWorkers": "Searching for available workers nearby...",
+    "noWorkersForTrade": "No workers available for this trade right now.",
+    "fullName": "Full Name",
+    "fullNameHint": "Enter your full name as it appears on ID",
+    "enterName": "Enter your name",
+    "trade": "Trade",
+    "serviceArea": "Service Area",
+    "serviceAreaHint": "e.g. Downtown, Westside, Citywide",
+    "enterServiceArea": "Enter service area",
+    "priceMin": "Price Min",
+    "minCharge": "Minimum charge",
+    "priceMax": "Price Max",
+    "maxCharge": "Maximum charge",
+    "phoneNumber": "Phone Number",
+    "phoneHint": "Clients will use this to contact you",
+    "enterPhone": "Enter phone number",
+    "profileCreatedMessage": "Your worker profile has been saved successfully.",
+    "typeMessage": "Type a message...",
+    "sendMessageToStart": "Send a message to start the conversation.",
+    "howWasExperience": "How was your experience?",
+    "tapStarToRate": "Tap a star to rate",
+    "shareExperience": "Share your experience (optional)...",
+    "poor": "Poor",
+    "fair": "Fair",
+    "good": "Good",
+    "veryGood": "Very Good",
+    "excellent": "Excellent",
+    "seedDatabase": "Seed Database",
+    "seedDescription": "This will create demo worker profiles, sample customers,\nand completed jobs with ratings in Firestore.\n\nRun this once before your live demo.",
+    "seedSuccess": "Database seeded successfully!\n10 workers, 2 customers, 3 completed jobs with ratings.",
+    "seedPermissionDenied": "Permission denied — seed only works via Firebase Console or CLI script (scripts/seed.dart).",
+    "seeding": "Seeding...",
+    "seedingDatabase": "Seeding database...",
+    "seedDatabaseBtn": "Seed Database",
+    "requiredField": "Required",
+    "idProofHint": "Enter your full name as it appears on ID",
+    "signInWithGoogle": "Sign in with Google",
+    "googleSignInFailed": "Google sign-in failed. Please try again.",
+    "accountExistsWithDifferentCredential": "This email is already registered with a password. Please sign in using your email and password instead.",
+    "googleSignInCancelled": "Google sign-in was cancelled.",
+    "reviewCount": "{count} review",
+    "@reviewCount": {
+        "placeholders": {
+            "count": {}
+        }
+    },
+    "reviewCountPlural": "{count} reviews",
+    "@reviewCountPlural": {
+        "placeholders": {
+            "count": {}
+        }
+    },
+    "jobsCompleted": "{count} job completed",
+    "@jobsCompleted": {
+        "placeholders": {
+            "count": {}
+        }
+    },
+    "jobsCompletedPlural": "{count} jobs completed",
+    "@jobsCompletedPlural": {
+        "placeholders": {
+            "count": {}
+        }
+    },
+    "counterOffer": "Counter-Offer",
+    "price": "Price",
+    "note": "Note",
+    "sendOffer": "Send Offer",
+    "offerSent": "Offer sent",
+    "failedToSendOffer": "Failed to send offer: {error}",
+    "@failedToSendOffer": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "profile": "Profile",
+    "editProfile": "Edit Profile",
+    "signOut": "Sign Out",
+    "signOutConfirm": "Are you sure you want to sign out?",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "profileUpdated": "Profile updated successfully",
+    "noRatingsYet": "No ratings yet",
+    "editName": "Edit Name",
+    "editPhone": "Edit Phone",
+    "editTrade": "Edit Trade",
+    "editPriceRange": "Edit Price Range",
+    "priceRange": "Price Range"
+}

@@ -1,0 +1,34 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "kaarigar-2",
+          "appId": "1:732184847368:android:19c8230b8e45cefa325dbd",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "kaarigar-2",
+          "configurations": {
+            "android": "1:732184847368:android:19c8230b8e45cefa325dbd",
+            "ios": "1:732184847368:ios:9638632ddcf9ea27325dbd",
+            "macos": "1:732184847368:ios:9638632ddcf9ea27325dbd",
+            "web": "1:732184847368:web:815cc32253f5078e325dbd",
+            "windows": "1:732184847368:web:40084cc1ccfa44f7325dbd"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "asia-south1",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

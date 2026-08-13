@@ -1,0 +1,256 @@
+{
+    "@@locale": "ur",
+    "home": "گھر",
+    "appTitle": "کاریگر",
+    "locationRequiredError": "لوکیشن درکار ہے۔ براہ کرم GPS فعال کریں۔",
+    "invalidPriceError": "براہ کرم قیمت کے لیے درست نمبر درج کریں۔",
+    "profileCreated": "پروفائل بن گیا",
+    "goToHome": "ہوم پر جائیں",
+    "failedToSaveProfile": "پروفائل محفوظ کرنے میں ناکامی: {error}",
+    "@failedToSaveProfile": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "createWorkerProfile": "ورکر پروفائل بنائیں",
+    "saveProfile": "پروفائل محفوظ کریں",
+    "failedToLoadProfile": "پروفائل لوڈ کرنے میں ناکامی: {error}",
+    "@failedToLoadProfile": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "jobAccepted": "نوکری قبول کر لی گئی!",
+    "failedToAcceptJob": "نوکری قبول کرنے میں ناکامی: {error}",
+    "@failedToAcceptJob": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "findingWorkersNearYou": "آپ کے قریب ورکرز تلاش کیے جا رہے ہیں...",
+    "workerProfileNotFound": "ورکر پروفائل نہیں ملا",
+    "errorText": "خرابی: {error}",
+    "@errorText": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "accept": "قبول کریں",
+    "noOpenJobsRightNow": "فی الحال کوئی کھلی نوکری نہیں",
+    "couldNotLoadRatings": "ریٹنگز لوڈ نہیں ہو سکیں",
+    "noJobsAcceptedYet": "ابھی تک کوئی نوکری قبول نہیں کی گئی",
+    "inProgress": "جاری ہے",
+    "completed": "مکمل",
+    "rated": "ریٹ کیا گیا",
+    "rate": "ریٹ کریں",
+    "chat": "چیٹ",
+    "ratingSubmitted": "ریٹنگ جمع کر دی گئی!",
+    "failedToSubmitRating": "ریٹنگ جمع کرنے میں ناکامی: {error}",
+    "@failedToSubmitRating": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "submitRating": "ریٹنگ جمع کریں",
+    "settings": "ترتیبات",
+    "appTheme": "ایپ تھیم",
+    "systemDefault": "سسٹم ڈیفالٹ",
+    "followDeviceTheme": "اپنے ڈیوائس کے تھیم کی پیروی کریں",
+    "light": "لائٹ",
+    "alwaysUseLightMode": "ہمیشہ لائٹ موڈ استعمال کریں",
+    "dark": "ڈارک",
+    "alwaysUseDarkMode": "ہمیشہ ڈارک موڈ استعمال کریں",
+    "failedToCompleteJob": "نوکری مکمل کرنے میں ناکامی۔ براہ کرم دوبارہ کوشش کریں۔",
+    "jobPosted": "نوکری پوسٹ ہو گئی",
+    "loadingJobDetails": "نوکری کی تفصیلات لوڈ ہو رہی ہیں...",
+    "somethingWentWrong": "کچھ غلط ہو گیا:\n{error}",
+    "@somethingWentWrong": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "jobInProgress": "نوکری جاری ہے",
+    "chatWithWorker": "ورکر کے ساتھ چیٹ کریں",
+    "markComplete": "مکمل نشان زد کریں",
+    "backToHome": "ہوم پر واپس جائیں",
+    "jobCompleted": "نوکری مکمل ہو گئی",
+    "notifyingNearbyWorkers": "قریبی ورکرز کو مطلع کیا جا رہا ہے",
+    "loadingWorkerDetails": "ورکر کی تفصیلات لوڈ ہو رہی ہیں...",
+    "couldNotLoadWorkerDetails": "ورکر کی تفصیلات لوڈ نہیں ہو سکیں.",
+    "noWorkerDetailsFound": "کوئی ورکر کی تفصیلات نہیں ملیں.",
+    "findingNearbyWorkers": "قریبی ورکرز تلاش کیے جا رہے ہیں...",
+    "seedDemoData": "ڈیمو ڈیٹا سیڈ کریں",
+    "back": "واپس",
+    "postAJob": "نوکری پوسٹ کریں",
+    "urgency": "عجلت",
+    "now": "اب",
+    "scheduled": "شیڈول شدہ",
+    "postJob": "نوکری پوسٹ کریں",
+    "errorLoadingJobs": "نوکریاں لوڈ کرنے میں خرابی:\n{error}",
+    "@errorLoadingJobs": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "viewDetails": "تفصیلات دیکھیں",
+    "postANewJob": "ایک نئی نوکری پوسٹ کریں",
+    "noActiveJobs": "کوئی فعال نوکریاں نہیں",
+    "failedToSendMessages": "پیغام بھیجنے میں ناکامی۔ اپنا کنکشن چیک کریں۔",
+    "loadingMessages": "پیغامات لوڈ ہو رہے ہیں...",
+    "errorLoadingMessages": "پیغامات لوڈ کرنے میں خرابی:\n{error}",
+    "@errorLoadingMessages": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "noMessagesYet": "ابھی تک کوئی پیغام نہیں",
+    "iNeedAWorker": "مجھے ایک ورکر کی ضرورت ہے",
+    "iAmAWorker": "میں ایک ورکر ہوں",
+    "signInFailed": "سائن ان ناکام ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔",
+    "noRoleFound": "کوئی کردار نہیں ملا۔ براہ کرم سائن اپ کریں۔",
+    "signUpFailed": "سائن اپ ناکام ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔",
+    "somethingWentWrongGeneric": "کچھ غلط ہو گیا: {error}",
+    "@somethingWentWrongGeneric": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "loading": "لوڈ ہو رہا ہے...",
+    "loadingYourProfile": "آپ کا پروفائل لوڈ ہو رہا ہے...",
+    "couldNotLoadYourProfile": "آپ کا پروفائل لوڈ نہیں ہو سکا۔ اپنا کنکشن چیک کریں۔",
+    "checkingProfile": "پروفائل چیک ہو رہا ہے...",
+    "noRoleAssigned": "آپ کے اکاؤنٹ کو کوئی کردار تفویض نہیں کیا گیا ہے۔ براہ کرم دوبارہ سائن اپ کریں۔",
+    "retry": "دوبارہ کوشش کریں",
+    "language": "زبان",
+    "english": "انگریزی",
+    "urdu": "اردو",
+    "findTrustedWorkersNearYou": "قریبی قابل اعتماد ورکرز تلاش کریں",
+    "onboardingSkip": "چھوڑیں",
+    "onboardingNext": "اگلا",
+    "onboardingGetStarted": "شروع کریں",
+    "onboardingTitle1": "کاریگر میں خوش آمدید",
+    "onboardingDesc1": "کاریگر آپ کو قریبی تصدیق شدہ ورکرز — الیکٹریشن، پلمبر، درزی، AC ٹیکنیشن، اور بڑھئی — سے جوڑتا ہے۔",
+    "onboardingTitle2": "نوکری پوسٹ کریں",
+    "onboardingDesc2": "اپنا کام بیان کریں، اپنا بجٹ اور عجلت منتخب کریں، اور ہم آپ کو آپ کے علاقے کے بہترین ورکرز سے ملا دیں گے۔",
+    "onboardingTitle3": "نوکریوں سے ملاپ حاصل کریں",
+    "onboardingDesc3": "ورکرز کو ان کی مہارت اور مقام کے مطابق نوکریوں کے اطلاع ملتے ہیں۔ اپنے شیڈول کے مطابق نوکریاں براؤز، منتخب اور قبول کریں۔",
+    "onboardingTitle4": "ریٹنگز اور اعتماد",
+    "onboardingDesc4": "ہر نوکری کے بعد، دونوں فریق ایک دوسرے کو ریٹ کرتے ہیں۔ اعلیٰ ریٹنگز اعتماد بڑھاتی ہیں اور سب کے لیے بہتر ملاپ کا باعث بنتی ہیں۔",
+    "howItWorks": "یہ کیسے کام کرتا ہے",
+    "email": "ای میل",
+    "password": "پاس ورڈ",
+    "passwordMinLength": "پاس ورڈ کم از کم 6 حروف کا ہونا چاہیے",
+    "enterEmail": "اپنا ای میل درج کریں",
+    "login": "لاگ ان",
+    "signUp": "سائن اپ",
+    "dontHaveAccount": "اکاؤنٹ نہیں ہے؟ سائن اپ کریں",
+    "alreadyHaveAccount": "پہلے سے اکاؤنٹ ہے؟ لاگ ان کریں",
+    "joiningAs": "{role} کے طور پر شامل ہو رہے ہیں",
+    "@joiningAs": {
+        "placeholders": {
+            "role": {}
+        }
+    },
+    "customerRole": "ایک کسٹمر",
+    "workerRole": "ایک ورکر",
+    "open": "کھلا",
+    "tapToPostJob": "نئی نوکری پوسٹ کرنے کے لیے نیچے دیئے گئے بٹن کو تھپتھپائیں۔",
+    "selectTrade": "ٹریڈ منتخب کریں",
+    "whatWorkerNeeded": "آپ کو کس قسم کے ورکر کی ضرورت ہے؟",
+    "shortDescription": "مختصر تفصیل",
+    "describeWorkNeeded": "مطلوبہ کام کی مختصر وضاحت کریں",
+    "enterDescription": "تفصیل درج کریں",
+    "fetchingLocation": "لوکیشن حاصل کی جا رہی ہے...",
+    "locationAcquired": "لوکیشن حاصل ہو گئی",
+    "locationUnavailable": "لوکیشن دستیاب نہیں - GPS فعال کریں",
+    "workerAcceptedJob": "ایک ورکر نے آپ کی نوکری قبول کر لی ہے اور راستے میں ہے!",
+    "jobMarkedComplete": "اس نوکری کو مکمل نشان زد کر دیا گیا ہے۔",
+    "searchingWorkers": "قریبی دستیاب ورکرز تلاش کیے جا رہے ہیں...",
+    "noWorkersForTrade": "اس وقت اس ٹریڈ کے لیے کوئی ورکر دستیاب نہیں۔",
+    "fullName": "مکمل نام",
+    "fullNameHint": "اپنا مکمل نام درج کریں جیسا کہ شناختی کارڈ پر ہے",
+    "enterName": "اپنا نام درج کریں",
+    "trade": "ٹریڈ",
+    "serviceArea": "سروس ایریا",
+    "serviceAreaHint": "مثلاً ڈاؤن ٹاؤن، ویسٹ سائیڈ، شہر بھر",
+    "enterServiceArea": "سروس ایریا درج کریں",
+    "priceMin": "کم از کم قیمت",
+    "minCharge": "کم سے کم چارج",
+    "priceMax": "زیادہ سے زیادہ قیمت",
+    "maxCharge": "زیادہ سے زیادہ چارج",
+    "phoneNumber": "فون نمبر",
+    "phoneHint": "گاہک آپ سے رابطہ کرنے کے لیے یہ استعمال کریں گے",
+    "enterPhone": "فون نمبر درج کریں",
+    "profileCreatedMessage": "آپ کا ورکر پروفائل کامیابی سے محفوظ ہو گیا ہے۔",
+    "typeMessage": "پیغام ٹائپ کریں...",
+    "sendMessageToStart": "گفتگو شروع کرنے کے لیے پیغام بھیجیں۔",
+    "howWasExperience": "آپ کا تجربہ کیسا تھا؟",
+    "tapStarToRate": "ریٹ دینے کے لیے ستارے پر تھپتھپائیں",
+    "shareExperience": "اپنا تجربہ شیئر کریں (اختیاری)...",
+    "poor": "ناقص",
+    "fair": "تھوک",
+    "good": "اچھا",
+    "veryGood": "بہت اچھا",
+    "excellent": "شاندار",
+    "seedDatabase": "ڈیٹا بیس سیڈ کریں",
+    "seedDescription": "یہ ڈیمو ورکر پروفائلز، نمونہ کسٹمرز، اور Firestore میں ریٹنگز کے ساتھ مکمل نوکریاں بنائے گا۔\n\nلائیو ڈیمو سے پہلے ایک بار چلائیں۔",
+    "seedSuccess": "ڈیٹا بیس کامیابی سے سیڈ ہو گیا!\n10 ورکرز، 2 کسٹمرز، 3 ریٹنگز کے ساتھ مکمل نوکریاں۔",
+    "seedPermissionDenied": "اجازت سے انکار — سیڈ صرف Firebase Console یا CLI اسکرپٹ (scripts/seed.dart) کے ذریعے کام کرتا ہے۔",
+    "seeding": "سیڈ ہو رہا ہے...",
+    "seedingDatabase": "ڈیٹا بیس سیڈ ہو رہا ہے...",
+    "seedDatabaseBtn": "ڈیٹا بیس سیڈ کریں",
+    "requiredField": "ضروری",
+    "idProofHint": "اپنا مکمل نام درج کریں جیسا کہ شناختی کارڈ پر ہے",
+    "signInWithGoogle": "Google سے سائن ان کریں",
+    "googleSignInFailed": "Google سائن ان ناکام ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔",
+    "accountExistsWithDifferentCredential": "یہ ای میل پہلے سے پاس ورڈ کے ساتھ رجسٹرڈ ہے۔ براہ کرم اپنے ای میل اور پاس ورڈ سے سائن ان کریں۔",
+    "googleSignInCancelled": "Google سائن ان منسوخ کر دیا گیا۔",
+    "reviewCount": "{count} جائزہ",
+    "@reviewCount": {
+        "placeholders": {
+            "count": {}
+        }
+    },
+    "reviewCountPlural": "{count} جائزے",
+    "@reviewCountPlural": {
+        "placeholders": {
+            "count": {}
+        }
+    },
+    "jobsCompleted": "{count} نوکری مکمل",
+    "@jobsCompleted": {
+        "placeholders": {
+            "count": {}
+        }
+    },
+    "jobsCompletedPlural": "{count} نوکریاں مکمل",
+    "@jobsCompletedPlural": {
+        "placeholders": {
+            "count": {}
+        }
+    },
+    "counterOffer": "کاؤنٹر آفر",
+    "price": "قیمت",
+    "note": "نوٹ",
+    "sendOffer": "آفر بھیجیں",
+    "offerSent": "آفر بھیج دی گئی",
+    "failedToSendOffer": "آفر بھیجنے میں ناکامی: {error}",
+    "@failedToSendOffer": {
+        "placeholders": {
+            "error": {}
+        }
+    },
+    "profile": "پروفائل",
+    "editProfile": "پروفائل میں ترمیم کریں",
+    "signOut": "سائن آؤٹ",
+    "signOutConfirm": "کیا آپ واقعی سائن آؤٹ کرنا چاہتے ہیں؟",
+    "cancel": "منسوخ کریں",
+    "saveChanges": "تبدیلیاں محفوظ کریں",
+    "profileUpdated": "پروفائل کامیابی سے اپ ڈیٹ ہو گیا",
+    "noRatingsYet": "ابھی تک کوئی ریٹنگ نہیں",
+    "editName": "نام میں ترمیم کریں",
+    "editPhone": "فون نمبر میں ترمیم کریں",
+    "editTrade": "ٹریڈ میں ترمیم کریں",
+    "editPriceRange": "قیمت کی حدود میں ترمیم کریں",
+    "priceRange": "قیمت کی حد"
+}

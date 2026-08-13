@@ -1,0 +1,106 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper Functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function getJob(jobId) {
+      return get(/databases/$(database)/documents/jobs/$(jobId)).data;
+    }
+
+    function isJobParticipant(jobId) {
+      let job = getJob(jobId);
+      return isSignedIn() && (
+        request.auth.uid == job.customerId ||
+        request.auth.uid == job.acceptedWorkerId
+      );
+    }
+
+    function canCreateRating(data) {
+      let job = getJob(data.jobId);
+      return isSignedIn() && (
+        data.raterId == request.auth.uid &&
+        job.status == 'completed' &&
+        (request.auth.uid == job.customerId || request.auth.uid == job.acceptedWorkerId)
+      );
+    }
+
+    // --- 1. Users Collection ---
+    // Users can read and write only their own document
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // --- 2. Workers Collection ---
+    // Any authenticated user can read worker profiles (needed for job matching)
+    // Only the worker themself can write their own profile
+    match /workers/{workerId} {
+      allow read: if isSignedIn();
+      allow write: if isOwner(workerId);
+    }
+
+    // --- 3. Jobs Collection ---
+    match /jobs/{jobId} {
+      // Any authenticated user can read job listings
+      allow read: if isSignedIn();
+
+      // Authenticated customer can create job listings owned by themselves
+      allow create: if isSignedIn() && request.resource.data.customerId == request.auth.uid;
+
+      // Update allowed if:
+      // 1. The job's customer is editing details or changing status (e.g., marking complete)
+      // 2. A matched worker is accepting an open job
+      allow update: if isSignedIn() && (
+        resource.data.customerId == request.auth.uid || (
+          request.auth.uid in resource.data.matchedWorkers &&
+          resource.data.status == 'open' &&
+          request.resource.data.status == 'accepted' &&
+          request.resource.data.acceptedWorkerId == request.auth.uid
+        )
+      );
+
+      // Only the job's customer can delete it
+      allow delete: if isSignedIn() && resource.data.customerId == request.auth.uid;
+
+      // --- 4. Messages Subcollection (jobs/{jobId}/messages/{messageId}) ---
+      // Only the job's customer and accepted worker can read and write messages in that job's chat
+      match /messages/{messageId} {
+        allow read, write: if isJobParticipant(jobId);
+      }
+
+      // --- 5. Offers Subcollection (jobs/{jobId}/offers/{offerId}) ---
+      match /offers/{offerId} {
+        // Any signed-in worker can create an offer (must set their own workerId)
+        allow create: if isSignedIn()
+          && request.resource.data.workerId == request.auth.uid;
+
+        // The job's customer can read all offers on their own job
+        // The offering worker can read their own offer
+        allow read: if isSignedIn() && (
+          resource.data.workerId == request.auth.uid
+          || getJob(jobId).customerId == request.auth.uid
+        );
+
+        // The job's customer can update offers (accept/reject)
+        allow update: if isSignedIn()
+          && getJob(jobId).customerId == request.auth.uid;
+      }
+    }
+
+    // --- 6. Ratings Collection ---
+    match /ratings/{ratingId} {
+      // Authenticated users can read ratings (for calculating averages and viewing reviews)
+      allow read: if isSignedIn();
+
+      // Only participants in a completed job can submit a rating
+      allow create: if canCreateRating(request.resource.data);
+    }
+  }
+}
